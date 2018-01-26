@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Dashboard]]
 * [[Entries]]
-  * [[Using Matrix Fields]]
+  * [[Using Matrix Fields|Using-Matrix-Fields]]
 * [[Globals]]
 * [[Assets]]

@@ -1,0 +1,1 @@
+Copyright &copy; Affiniture Cards Limited 2018 
